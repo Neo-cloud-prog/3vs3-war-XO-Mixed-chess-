@@ -1,0 +1,21 @@
+C:\Users\user\source\repos\3vs3 war\bin\Debug\3vs3 war.exe.config
+C:\Users\user\source\repos\3vs3 war\bin\Debug\3vs3 war.exe
+C:\Users\user\source\repos\3vs3 war\bin\Debug\3vs3 war.pdb
+C:\Users\user\source\repos\3vs3 war\obj\Debug\3vs3 war.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\3vs3 war\obj\Debug\3vs3 war.csproj.SuggestedBindingRedirects.cache
+C:\Users\user\source\repos\3vs3 war\obj\Debug\_3vs3_war.Form1.resources
+C:\Users\user\source\repos\3vs3 war\obj\Debug\_3vs3_war.Properties.Resources.resources
+C:\Users\user\source\repos\3vs3 war\obj\Debug\3vs3 war.csproj.GenerateResource.cache
+C:\Users\user\source\repos\3vs3 war\obj\Debug\3vs3 war.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\3vs3 war\obj\Debug\3vs3 war.exe
+C:\Users\user\source\repos\3vs3 war\obj\Debug\3vs3 war.pdb
+C:\Users\hp\Documents\My Workspace\programming-workspace\Programming_Advice_Roadmap\14 - C# - Level 1\3vs3 war\bin\Debug\3vs3 war.exe.config
+C:\Users\hp\Documents\My Workspace\programming-workspace\Programming_Advice_Roadmap\14 - C# - Level 1\3vs3 war\bin\Debug\3vs3 war.exe
+C:\Users\hp\Documents\My Workspace\programming-workspace\Programming_Advice_Roadmap\14 - C# - Level 1\3vs3 war\bin\Debug\3vs3 war.pdb
+C:\Users\hp\Documents\My Workspace\programming-workspace\Programming_Advice_Roadmap\14 - C# - Level 1\3vs3 war\obj\Debug\3vs3 war.csproj.AssemblyReference.cache
+C:\Users\hp\Documents\My Workspace\programming-workspace\Programming_Advice_Roadmap\14 - C# - Level 1\3vs3 war\obj\Debug\_3vs3_war.Form1.resources
+C:\Users\hp\Documents\My Workspace\programming-workspace\Programming_Advice_Roadmap\14 - C# - Level 1\3vs3 war\obj\Debug\_3vs3_war.Properties.Resources.resources
+C:\Users\hp\Documents\My Workspace\programming-workspace\Programming_Advice_Roadmap\14 - C# - Level 1\3vs3 war\obj\Debug\3vs3 war.csproj.GenerateResource.cache
+C:\Users\hp\Documents\My Workspace\programming-workspace\Programming_Advice_Roadmap\14 - C# - Level 1\3vs3 war\obj\Debug\3vs3 war.csproj.CoreCompileInputs.cache
+C:\Users\hp\Documents\My Workspace\programming-workspace\Programming_Advice_Roadmap\14 - C# - Level 1\3vs3 war\obj\Debug\3vs3 war.exe
+C:\Users\hp\Documents\My Workspace\programming-workspace\Programming_Advice_Roadmap\14 - C# - Level 1\3vs3 war\obj\Debug\3vs3 war.pdb
